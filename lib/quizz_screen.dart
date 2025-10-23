@@ -83,9 +83,9 @@ class _QuizzScreenState extends State<QuizzScreen> {
       showResult();
       return;
     }
-    if (selectedAnswerIndex == null) {
-      userAnswers.add(-1);
-    }
+    // if (selectedAnswerIndex == null) {
+    //   userAnswers.add(-1);
+    // }
     setState(() {
       questionIndex++;
       selectedAnswerIndex = null;
